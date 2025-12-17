@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+    <link rel="stylesheet" href="/CSS/customer.css">
+</head>
+<body>
+    
+    <header>
+        <div class="container header-container">
+            <a href="/HTML/index.html" class="logo">Tabree<span>za</span></a>
+            <nav>
+                <ul>
+                    <li><a href="/HTML/index.html">Home</a></li>
+                    <li><a href="/HTML/customer.html" class="active">Products</a></li>
+                    <li><a href="/HTML/about.html">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="login.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+  
+    <section class="customer-hero">
+        <div class="container">
+            <h1>Discover Handmade Treasures</h1>
+            <p>Find unique, authentic products crafted with passion and skill</p>
+        </div>
+    </section>
+
+    
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters-container">
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search products...">
+                    <button class="btn btn-primary">Search</button>
+                </div>
+                <div class="filter-options">
+                    <select id="categoryFilter">
+                        <option value="">All Categories</option>
+                        <option value="food">Food Items</option>
+                        <option value="tools">Tools & Equipment</option>
+                        <option value="heritage">Heritage Items</option>
+                        <option value="home">Home Products</option>
+                    </select>
+                    <select id="priceFilter">
+                        <option value="">Any Price</option>
+                        <option value="0-5">0 - 5 OMR</option>
+                        <option value="5-10">5 - 10 OMR</option>
+                        <option value="10-15">10 - 15 OMR</option>
+                        <option value="15+">15 OMR+</option>
+                    </select>
+                    <select id="sortBy">
+                        <option value="newest">Newest First</option>
+                        <option value="price-low">Price: Low to High</option>
+                        <option value="price-high">Price: High to Low</option>
+                        <option value="rating">Highest Rated</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+<section class="section products-section">
+  <div class="container">
+    <div class="products-header">
+      <h2>All Products</h2>
+      <div class="products-count">Showing <span id="productsCount">6</span> products</div>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+
+      
+      <div class="product-card" data-category="food" data-price="18" data-rating="4.7">
+        <img class="product-image" src="/images/halwa.jpeg" alt="Omani Halwa">
+        <div class="product-body">
+          <div class="product-top">
+            <span class="product-category">Food Items</span>
+            <span class="product-rating">⭐ 4.7</span>
+          </div>
+          <h3 class="product-title">Omani Halwa (500g)</h3>
+          <p class="product-desc">Traditional handmade halwa with premium ingredients.</p>
+          <div class="product-bottom">
+            <span class="product-price">3 OMR</span>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="product-card" data-category="heritage" data-price="85" data-rating="4.9">
+        <img class="product-image" src="/images/عقد قضه.jpg" alt="Silver Necklace">
+        <div class="product-body">
+          <div class="product-top">
+            <span class="product-category">Heritage Items</span>
+            <span class="product-rating">⭐ 4.9</span>
+          </div>
+          <h3 class="product-title">Silver Heritage Necklace</h3>
+          <p class="product-desc">Handcrafted silver necklace inspired by Omani heritage.</p>
+          <div class="product-bottom">
+            <span class="product-price">25 OMR</span>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="product-card" data-category="home" data-price="32" data-rating="4.5">
+        <img class="product-image" src="/images/basket.webp" alt="Handmade Basket">
+        <div class="product-body">
+          <div class="product-top">
+            <span class="product-category">Home Products</span>
+            <span class="product-rating">⭐ 4.5</span>
+          </div>
+          <h3 class="product-title">Handwoven Basket</h3>
+          <p class="product-desc">Durable and beautiful basket for home storage & decor.</p>
+          <div class="product-bottom">
+            <span class="product-price">1 OMR</span>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="product-card" data-category="tools" data-price="6" data-rating="4.3">
+        <img class="product-image" src="/images/ff.jpeg" alt="Wood Tools Set">
+        <div class="product-body">
+          <div class="product-top">
+            <span class="product-category">Tools & Equipment</span>
+            <span class="product-rating">⭐ 4.3</span>
+          </div>
+          <h3 class="product-title">Pottery</h3>
+          <p class="product-desc">Pottery is the art, craft, and products of shaping clay and other ceramic materials into functional or decorative objects</p>
+          <div class="product-bottom">
+            <span class="product-price">6 OMR</span>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="product-card" data-category="food" data-price="3" data-rating="4.6">
+        <img class="product-image" src="/images/dates.webp" alt="Premium Dates">
+        <div class="product-body">
+          <div class="product-top">
+            <span class="product-category">Food Items</span>
+            <span class="product-rating">⭐ 4.6</span>
+          </div>
+          <h3 class="product-title">Premium Dates (1kg)</h3>
+          <p class="product-desc">High-quality dates packed fresh from local farms.</p>
+          <div class="product-bottom">
+            <span class="product-price">3 OMR</span>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="product-card" data-category="heritage" data-price="3.5" data-rating="4.8">
+        <img class="product-image" src="/images/khanger.jpg" alt="Decorative Khanjar">
+        <div class="product-body">
+          <div class="product-top">
+            <span class="product-category">Heritage Items</span>
+            <span class="product-rating">⭐ 4.8</span>
+          </div>
+          <h3 class="product-title">Decorative Khanjar (Replica)</h3>
+          <p class="product-desc">A decorative heritage replica for display and gifting.</p>
+          <div class="product-bottom">
+            <span class="product-price">3.5 OMR</span>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="product-card" data-category="heritage" data-price="9.5" data-rating="4.8">
+        <img class="product-image" src="/images/fff.jpeg" alt="Pottery with a cup">
+        <div class="product-body">
+          <div class="product-top">
+            <span class="product-category">Heritage Items</span>
+            <span class="product-rating">⭐ 4.8</span>
+          </div>
+          <h3 class="product-title">Pottery with a cup</h3>
+          <p class="product-desc">Handmade pottery with a drinking cup</p>
+          <div class="product-bottom">
+            <span class="product-price">9.5 OMR</span>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="product-card" data-category="food" data-price="120" data-rating="3.8">
+        <img class="product-image" src="/images/bearthday cake.jpeg" alt="Birthday Cake">
+        <div class="product-body">
+          <div class="product-top">
+            <span class="product-category">Food</span>
+            <span class="product-rating">⭐ 4.8</span>
+          </div>
+          <h3 class="product-title">Birthday Cake</h3>
+          <p class="product-desc">A colorful and fun candy-themed birthday cake decorated with a rainbow, lollipops, donuts, and ice cream details. Perfect for kids’ birthdays and special celebrations. Custom name and colors are available upon request.</p>
+          <div class="product-bottom">
+            <span class="product-price">9 OMR</span>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="product-card" data-category="home" data-price="120" data-rating="3.2">
+        <img class="product-image" src="/images/car hang.jpeg" alt="Handmade Crochet Car Hanging Toy">
+        <div class="product-body">
+          <div class="product-top">
+            <span class="product-category">Home Products</span>
+            <span class="product-rating">⭐ 3.2</span>
+          </div>
+          <h3 class="product-title">Handmade Crochet Car Hanging Toy</h3>
+          <p class="product-desc">A cute handmade crochet hanging toy, perfect for decorating your car or bag. Made with soft yarn and detailed craftsmanship, adding a cozy and playful touch wherever it’s placed.</p>
+          <div class="product-bottom">
+            <span class="product-price">3 OMR</span>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="product-card" data-category="home" data-price="120" data-rating="2.8">
+        <img class="product-image" src="/images/toy.jpeg" alt="Handmade Crochet Bunny Doll">
+        <div class="product-body">
+          <div class="product-top">
+            <span class="product-category">Home Products</span>
+            <span class="product-rating">⭐ 2.8</span>
+          </div>
+          <h3 class="product-title">Handmade Crochet Bunny Doll</h3>
+          <p class="product-desc">A handmade crochet bunny doll wearing a stylish grey outfit. Soft, lightweight, and perfect as a gift for children, nursery decor, or baby showers.</p>
+          <div class="product-bottom">
+            <span class="product-price">5 OMR</span>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="product-card" data-category="home" data-price="120" data-rating="4.1">
+        <img class="product-image" src="/images/cc.jpeg" alt="Handmade Crochet Coaster / Doily">
+        <div class="product-body">
+          <div class="product-top">
+            <span class="product-category">Home Products</span>
+            <span class="product-rating">⭐ 4.1</span>
+          </div>
+          <h3 class="product-title">Handmade Crochet Coaster / Doily</h3>
+          <p class="product-desc">A beautiful handmade crochet coaster with floral details and soft colors. Ideal for decorating your table or serving drinks in a stylish and cozy way.</p>
+          <div class="product-bottom">
+            <span class="product-price">4 OMR</span>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="product-card" data-category="home" data-price="120" data-rating="2.5">
+        <img class="product-image" src="/images/white toy.jpeg" alt="Handmade Crochet Bunny Toy">
+        <div class="product-body">
+          <div class="product-top">
+            <span class="product-category">Home Products</span>
+            <span class="product-rating">⭐ 2.5</span>
+          </div>
+          <h3 class="product-title">Handmade Crochet Bunny Toy</h3>
+          <p class="product-desc">A handmade crochet bunny doll with a simple and calm design, dressed in a cute crochet outfit. Perfect as a newborn gift, children’s toy, or nursery decoration.</p>
+          <div class="product-bottom">
+            <span class="product-price">5 OMR</span>
+            <button class="btn btn-primary">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+
+
+
+
+
+    </div>
+
+    <div class="load-more-container">
+      <button id="loadMore" class="btn btn-primary">Load More Products</button>
+    </div>
+  </div>
+</section>
+
+
+    
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Tabreeza</h3>
+                    <p>We focus on creating an engaging digital experience built on clarity, reliability, and innovation. Whether users are browsing for knowledge, exploring services, or interacting with our features, our goal is to ensure a smooth and meaningful journey.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="customer.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="sellers.html">Sell on Tabreeza</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>Email: info@tabreeza.com</li>
+                        <li>Phone: +968 99000099</li>
+                        <li>Address: Sultan Qaboos University</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Tabreeza. All rights reserved for Wqaas students.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/customer.js"></script>
+</body>
+</html>

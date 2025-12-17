@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seller Dashboard</title>
+    <link rel="stylesheet" href="/CSS/style.css">
+    <link rel="stylesheet" href="/CSS/seller.css">
+</head>
+<body>
+   
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">Tabree<span>za</span></a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="customer.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="auth-buttons">
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="login.html" class="btn btn-primary">Sign Up</a>
+            </div>
+        </div>
+    </header>
+
+   
+    <section class="seller-hero">
+        <div class="container">
+            <h1>Start Selling on Tabreeza</h1>
+            <p>Reach thousands of customers and grow your handmade business</p>
+            <a href="#seller-form" class="btn btn-primary">Become a Seller</a>
+        </div>
+    </section>
+
+    
+    <section class="section benefits-section">
+        <div class="container">
+            <h2 class="section-title">Why Sell on Tabreeza?</h2>
+            <div class="benefits">
+                <div class="benefit-card">
+                    <div class="benefit-icon">👥</div>
+                    <h3>Large Customer Base</h3>
+                    <p>Access thousands of customers looking for unique, handmade products.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💰</div>
+                    <h3>Higher Profits</h3>
+                    <p>Keep more of your earnings with our competitive commission rates.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🛠️</div>
+                    <h3>Easy to Use</h3>
+                    <p>Simple tools to manage your products, orders, and inventory.</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📈</div>
+                    <h3>Growth Support</h3>
+                    <p>Resources and guidance to help your business grow.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="section seller-form-section" id="seller-form">
+        <div class="container">
+            <h2 class="section-title">Join Our Community of Sellers</h2>
+            <div class="form-container">
+                <form id="sellerApplicationForm">
+                    <div class="form-group">
+                        <label for="businessName">Business Name *</label>
+                        <input type="text" id="businessName" name="businessName" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="businessType">Business Type *</label>
+                        <select id="businessType" name="businessType" required>
+                            <option value="">Select Business Type</option>
+                            <option value="individual">Individual Artisan</option>
+                            <option value="small-business">Small Business</option>
+                            <option value="cooperative">Cooperative/Group</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="categories">Product Categories *</label>
+                        <div class="checkbox-group">
+                            <label>
+                                <input type="checkbox" name="categories" value="food"> Food Items
+                            </label>
+                            <label>
+                                <input type="checkbox" name="categories" value="tools"> Tools & Equipment
+                            </label>
+                            <label>
+                                <input type="checkbox" name="categories" value="heritage"> Heritage Items
+                            </label>
+                            <label>
+                                <input type="checkbox" name="categories" value="home"> Home Products
+                            </label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="description">Business Description *</label>
+                        <textarea id="description" name="description" rows="4" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="products">Example Products (Upload images or provide links)</label>
+                        <input type="file" id="products" name="products" multiple accept="image/*">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>
+                            <input type="checkbox" name="terms" required>
+                            I agree to the <a href="#">Terms of Service</a> and <a href="#">Seller Agreement</a> *
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary btn-large">Submit Application</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    
+    <div id="successMessage" class="success-message" style="display: none;">
+        <div class="container">
+            <p>Thank you for your application! We'll review it and contact you within 2-3 business days.</p>
+        </div>
+    </div>
+
+    
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>Tabreeza</h3>
+                    <p>We focus on creating an engaging digital experience built on clarity, reliability, and innovation. Whether users are browsing for knowledge, exploring services, or interacting with our features, our goal is to ensure a smooth and meaningful journey.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="customer.html">Products</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="sellers.html">Sell on Tabreeza</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>Email: info@tabreeza.com</li>
+                        <li>Phone: +968 99000099</li>
+                        <li>Address: Sultan Qaboos University</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Tabreeza. All rights reserved for Wqaas students.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/sellers.js"></script>
+</body>
+</html>
